@@ -1,4 +1,3 @@
-# Pet projects description
 I developed the backend for two high-performance applications: an SSO gRPC service and a REST API for a task tracking system. Both projects were implemented using Go (Golang) and PostgreSQL, which ensured high performance and reliability.
 
 ## Key Achievements and Features
