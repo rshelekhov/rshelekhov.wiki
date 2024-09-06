@@ -26,6 +26,7 @@ I also prepared Postman collections with examples of all available API requests,
 Both services are deployed on a dev server and are available at the following addresses:
 * SSO gRPC: [sso.reframedapp.com](sso.reframedapp.com)
 * REST API: [reframedapp.com](reframedapp.com)
+
 The dev server runs on [nginx-le](https://github.com/nginx-le/nginx-le) using an SSL certificate issued by Let's Encrypt, which provides a secure connection and protects data.
 You can check that sending the requests to reframedapp.com via Postman or curl.
 
